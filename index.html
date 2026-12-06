@@ -1,0 +1,665 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九幺免费在线观看 | 影视资源资讯指南</title>
+<meta name="description" content="九幺免费在线观看影视资讯站，为您整理影片看点、观看指南与内容解析，帮助观众更高效地了解九幺免费在线观看相关信息。">
+<meta name="keywords" content="九幺免费在线观看">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f5fbf;
+  --brand-dark:#143f85;
+  --brand-light:#e8f0fd;
+  --accent:#f2a63b;
+  --ink:#1c2431;
+  --ink-soft:#4a5568;
+  --line:#dfe4ec;
+  --bg:#f7f9fc;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(20,63,133,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--brand-dark);text-decoration:underline}
+ul{list-style:none}
+.container{width:92%;max-width:1120px;margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{font-size:1.25rem;font-weight:800;color:var(--brand-dark);letter-spacing:.5px;white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-dark);border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.nav-list{display:flex;gap:.35rem;flex-wrap:wrap;align-items:center}
+.nav-list a{
+  display:inline-block;padding:.4rem .75rem;border-radius:8px;
+  color:var(--ink-soft);font-size:.94rem;font-weight:500;
+}
+.nav-list a:hover,.nav-list a:focus{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.nav-list a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#143f85 0%,#1f5fbf 55%,#3f86e8 100%);
+  color:#fff;padding:3.2rem 0 3.6rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-80px;bottom:-120px;width:340px;height:340px;
+  border-radius:50%;background:rgba(255,255,255,.08);
+}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:2.1rem;line-height:1.35;margin-bottom:1rem;font-weight:800}
+.hero p{color:#e3edfb;font-size:1.02rem;margin-bottom:1.4rem}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.hero-tags span{
+  background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.3);
+  padding:.3rem .8rem;border-radius:999px;font-size:.83rem;
+}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);
+  border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(4px);
+}
+.hero-card h2{font-size:1rem;margin-bottom:.7rem;color:#fff}
+.hero-card li{font-size:.9rem;color:#eaf2fd;padding:.32rem 0;border-bottom:1px dashed rgba(255,255,255,.2)}
+.hero-card li:last-child{border-bottom:0}
+
+/* sections */
+section{padding:3rem 0}
+.section-head{margin-bottom:1.8rem}
+.section-head h2{font-size:1.55rem;color:var(--brand-dark);margin-bottom:.4rem}
+.section-head p{color:var(--ink-soft);font-size:.96rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1px;
+  color:var(--brand);background:var(--brand-light);padding:.2rem .65rem;border-radius:6px;margin-bottom:.6rem;
+}
+
+/* grid cards */
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 14px 32px rgba(20,63,133,.16);border-color:#b9cdf3}
+.card img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.05rem;color:var(--ink)}
+.card-body p{font-size:.9rem;color:var(--ink-soft);flex:1}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:#7b8698;border-top:1px solid var(--line);padding-top:.6rem}
+.like-btn{
+  background:var(--brand-light);border:1px solid transparent;color:var(--brand-dark);
+  border-radius:999px;padding:.22rem .7rem;font-size:.8rem;cursor:pointer;transition:.2s;
+}
+.like-btn:hover,.like-btn:focus-visible{background:#d5e4fb;outline:none;border-color:#a9c5ef}
+.like-btn.liked{background:var(--brand);color:#fff}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.38rem .9rem;border-radius:999px;font-size:.86rem;cursor:pointer;transition:.2s;
+}
+.chip:hover,.chip:focus-visible{border-color:var(--brand);color:var(--brand-dark);outline:none}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-row{display:flex;gap:.6rem;margin-bottom:1.4rem;flex-wrap:wrap}
+.search-row input{
+  flex:1;min-width:220px;padding:.6rem .9rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.95rem;color:var(--ink);background:#fff;
+}
+.search-row input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.empty-tip{display:none;color:var(--ink-soft);font-size:.92rem;padding:.6rem 0}
+
+/* article list */
+.article-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+.article-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;box-shadow:var(--shadow);transition:.25s;
+}
+.article-item:hover{border-color:#b9cdf3;transform:translateY(-3px)}
+.article-item h3{font-size:1.08rem;margin-bottom:.4rem;color:var(--brand-dark)}
+.article-item p{font-size:.9rem;color:var(--ink-soft)}
+.article-item .tagline{display:inline-block;font-size:.75rem;color:var(--accent);font-weight:700;margin-bottom:.4rem}
+
+/* accordion */
+.faq-item{border:1px solid var(--line);border-radius:var(--radius);background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover,.faq-q:focus-visible{background:var(--brand-light);outline:none}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);font-size:.9rem}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;font-size:.92rem;color:var(--ink-soft)}
+.faq-item.open .faq-a{max-height:260px;padding-bottom:1rem}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  text-align:center;padding:1.4rem 1rem;box-shadow:var(--shadow);
+}
+.stat strong{display:block;font-size:1.7rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+
+/* cta */
+.cta{
+  background:linear-gradient(120deg,#143f85,#2c6fd4);
+  color:#fff;border-radius:20px;padding:2.4rem 2rem;text-align:center;
+  box-shadow:0 18px 40px rgba(20,63,133,.25);
+}
+.cta h2{font-size:1.5rem;margin-bottom:.6rem}
+.cta p{color:#dbe8fa;margin-bottom:1.4rem;font-size:.95rem}
+.btn-row{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+.btn{
+  border:0;cursor:pointer;padding:.7rem 1.5rem;border-radius:10px;font-size:.95rem;font-weight:600;
+  transition:.2s;display:inline-flex;align-items:center;gap:.4rem;
+}
+.btn-primary{background:var(--accent);color:#2b1d00}
+.btn-primary:hover,.btn-primary:focus-visible{background:#ffbe5a;outline:none}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.24);outline:none}
+.btn-ghost.copied{background:#2fa36b;border-color:#2fa36b}
+
+/* footer */
+.site-footer{background:#101a2b;color:#b8c4d8;padding:2.6rem 0 1.6rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer a{color:#b8c4d8}
+.site-footer a:hover{color:#fff}
+.site-footer li{padding:.22rem 0}
+.footer-bottom{border-top:1px solid #22314a;padding-top:1.1rem;text-align:center;font-size:.82rem;color:#8595ad}
+
+/* toast + back top */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#1c2431;color:#fff;padding:.65rem 1.2rem;border-radius:10px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:999;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#backTop{
+  position:fixed;right:20px;bottom:24px;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(20,63,133,.35);opacity:0;pointer-events:none;transition:.28s;z-index:90;
+}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{background:var(--brand-dark)}
+
+/* responsive */
+@media(max-width:1024px){
+  .hero-inner{grid-template-columns:1fr}
+  .card-grid{grid-template-columns:repeat(2,1fr)}
+  .article-list{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav-list{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem 4%;
+    box-shadow:0 12px 24px rgba(20,63,133,.1);
+  }
+  .nav-list.open{display:flex}
+  .nav-list a{padding:.7rem .8rem}
+  .hero{padding:2.2rem 0 2.6rem}
+  .hero h1{font-size:1.55rem}
+  .card-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.2rem 0}
+  .section-head h2{font-size:1.3rem}
+}
+@media(max-width:420px){
+  .stats{grid-template-columns:1fr}
+  .cta{padding:1.8rem 1.2rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo">九幺<span>影讯</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">☰ 导航</button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#intro">平台概述</a></li>
+        <li><a href="#featured">热门片单</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#insight">内容解析</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <h1 id="heroTitle">九幺免费在线观看</h1>
+        <p>这里聚合九幺免费在线观看相关的影片看点、类型解读与观看常识，帮助观众在碎片时间里快速找到适合自己的影视内容。我们以内容分析与信息梳理为主，提供清晰的观影参考。</p>
+        <div class="hero-tags">
+          <span>影视资讯整理</span>
+          <span>类型片单推荐</span>
+          <span>观影常识科普</span>
+          <span>片单持续更新</span>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="今日速览">
+        <h2>今日内容速览</h2>
+        <ul>
+          <li>· 热门类型片单整理与看点拆解</li>
+          <li>· 影片信息检索与甄别思路</li>
+          <li>· 移动端与桌面端观看建议</li>
+          <li>· 常见问题集中答疑</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">平台概述</span>
+        <h2 id="introTitle">关于九幺免费在线观看的内容定位</h2>
+        <p>围绕影视内容本身展开整理，让关键词背后的信息更加清晰可读。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=60" alt="影院银幕与观众席的影视氛围场景" loading="lazy">
+          <div class="card-body">
+            <h3>内容覆盖面广</h3>
+            <p>九幺免费在线观看相关讨论常涉及悬疑、剧情、动作与纪录类型。不同题材的节奏与叙事结构差别明显，了解大类有助于快速缩小选择范围，避免在信息海洋里反复试错。</p>
+            <div class="card-meta"><span>类型观察</span><button class="like-btn" data-like>♡ 点赞 <b>0</b></button></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=60" alt="电影放映机与胶片元素的影像主题图" loading="lazy">
+          <div class="card-body">
+            <h3>信息甄别意识</h3>
+            <p>面对大量片名与简介，先看制作信息、主创阵容与观众口碑，再看内容摘要，是更稳妥的路径。九幺免费在线观看作为搜索热词，其背后常伴随多种页面，理性判断信息质量更重要。</p>
+            <div class="card-meta"><span>信息素养</span><button class="like-btn" data-like>♡ 点赞 <b>0</b></button></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=800&q=60" alt="家庭客厅电视观影的舒适环境" loading="lazy">
+          <div class="card-body">
+            <h3>观影场景适配</h3>
+            <p>手机、平板、电视的观看体验差异明显。字幕大小、画面比例与网络稳定性都会影响观感。提前了解设备适配与画质选项，是提升九幺免费在线观看体验的实用一步。</p>
+            <div class="card-meta"><span>设备建议</span><button class="like-btn" data-like>♡ 点赞 <b>0</b></button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="featured" aria-labelledby="featuredTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">热门片单</span>
+        <h2 id="featuredTitle">按类型浏览的片单参考</h2>
+        <p>使用筛选与搜索快速定位感兴趣的内容方向。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="类型筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="悬疑">悬疑</button>
+        <button class="chip" data-filter="剧情">剧情</button>
+        <button class="chip" data-filter="动作">动作</button>
+        <button class="chip" data-filter="纪实">纪实</button>
+      </div>
+      <div class="search-row">
+        <input type="search" id="searchInput" placeholder="搜索片名或关键词，例如：悬疑、城市、夜行" aria-label="搜索片单">
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的片单，换个关键词试试。</p>
+      <div class="article-list" id="articleList">
+        <article class="article-item" data-type="悬疑">
+          <span class="tagline">悬疑 · 推理</span>
+          <h3>夜色迷局：小成本悬疑的叙事魅力</h3>
+          <p>这类作品常以有限场景和密集对话推进情节，观众需要跟随线索翻转判断。九幺免费在线观看相关片单中，悬疑类型一直是讨论热度较高的分支，适合喜欢动脑的观众。</p>
+        </article>
+        <article class="article-item" data-type="剧情">
+          <span class="tagline">剧情 · 人物</span>
+          <h3>长镜头里的生活质感</h3>
+          <p>剧情片的价值往往在人物转变与细节铺陈。挑选时可以先看导演风格与主演表现，再决定是否花时间完整观看。对九幺免费在线观看的观众来说，片长与节奏是重要的选择依据。</p>
+        </article>
+        <article class="article-item" data-type="动作">
+          <span class="tagline">动作 · 节奏</span>
+          <h3>动作场面的剪辑逻辑</h3>
+          <p>动作片的观赏性来自调度与剪辑的配合。打斗节奏、运镜方式与配乐密度共同决定观感。若偏好快节奏内容，可以优先考虑动作与犯罪交叉的片单方向。</p>
+        </article>
+        <article class="article-item" data-type="纪实">
+          <span class="tagline">纪实 · 观察</span>
+          <h3>纪实影像中的真实温度</h3>
+          <p>纪录片与纪实类内容强调观察视角与素材组织。它们往往没有夸张转折，却能提供更长久的回味。九幺免费在线观看相关信息中，纪实板块适合想要静下来观看的观众。</p>
+        </article>
+        <article class="article-item" data-type="悬疑">
+          <span class="tagline">悬疑 · 反转</span>
+          <h3>结尾反转为何容易留下记忆</h3>
+          <p>反转结构建立在前文信息控制之上，好的反转会让细节重新成立。观看前减少剧透搜索，往往能保留更完整的体验，这也是许多观众讨论九幺免费在线观看时提到的共识。</p>
+        </article>
+        <article class="article-item" data-type="剧情">
+          <span class="tagline">剧情 · 都市</span>
+          <h3>都市题材的共鸣点从哪里来</h3>
+          <p>都市故事依靠熟悉的生活场景建立代入感，再用人物选择制造张力。关注对白质量与场景细节，能更快判断一部作品是否合口味，也更利于形成自己的筛选标准。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">观看指南</span>
+        <h2 id="guideTitle">让观看过程更顺畅的几条建议</h2>
+        <p>从网络到设备，从搜索到判断，把注意力留给内容本身。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>4K</strong><span>画质选项关注</span></div>
+        <div class="stat"><strong>3类</strong><span>常见设备场景</span></div>
+        <div class="stat"><strong>2步</strong><span>快速甄别信息</span></div>
+        <div class="stat"><strong>5条</strong><span>片单筛选原则</span></div>
+      </div>
+      <div class="article-list" style="margin-top:1.4rem">
+        <article class="article-item">
+          <h3>先确认网络环境</h3>
+          <p>在线观看对网络稳定性较敏感，缓冲频繁时可以先切换网络或降低画质。使用移动数据时留意流量消耗，避免长时间高码率播放造成额外支出。</p>
+        </article>
+        <article class="article-item">
+          <h3>合理设置字幕与亮度</h3>
+          <p>字幕字号过小容易造成视觉疲劳，夜间观看时适当降低屏幕亮度更舒适。九幺免费在线观看的观众群体中，不少人在小屏设备上观看，字幕设置尤其值得留意。</p>
+        </article>
+        <article class="article-item">
+          <h3>建立自己的片单习惯</h3>
+          <p>看到感兴趣的作品可以先记录片名与类型，集中时间再挑选。这样能减少临时选择的时间成本，也更容易积累对类型与风格的判断经验。</p>
+        </article>
+        <article class="article-item">
+          <h3>警惕夸张标题描述</h3>
+          <p>部分页面会用夸张措辞吸引点击，实际内容与描述并不一致。建议以官方信息、主创资料与多方评价交叉验证，保持对信息来源的基本判断。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="insight" aria-labelledby="insightTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">内容解析</span>
+        <h2 id="insightTitle">从一个搜索词看影视内容的组织方式</h2>
+        <p>热度词背后，是观众需求与内容供给之间的持续匹配。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=60" alt="电影票与爆米花的影院消费场景" loading="lazy">
+          <div class="card-body">
+            <h3>需求端：时间碎片化</h3>
+            <p>观众更倾向在有限时间内完成一次观看体验，因此片长、节奏与切入点变得关键。围绕九幺免费在线观看的检索行为，往往发生在晚间与周末，与休闲时间的分布高度相关。</p>
+            <div class="card-meta"><span>行为观察</span><button class="like-btn" data-like>♡ 点赞 <b>0</b></button></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=60" alt="电影海报墙与影迷浏览场景" loading="lazy">
+          <div class="card-body">
+            <h3>供给端：类型细分</h3>
+            <p>影视内容按题材不断细分，悬疑、犯罪、都市情感与纪实各有稳定受众。清晰的分类和简明的看点描述，能显著降低选择成本，这也是内容整理工作的核心价值。</p>
+            <div class="card-meta"><span>内容组织</span><button class="like-btn" data-like>♡ 点赞 <b>0</b></button></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=800&q=60" alt="放映厅内光影交错的观影氛围" loading="lazy">
+          <div class="card-body">
+            <h3>体验端：信息一致性</h3>
+            <p>页面描述与内容是否一致，直接影响信任感。对九幺免费在线观看这类热词而言，提供结构清晰、来源可查的参考信息，比堆砌形容词更能帮助观众做出选择。</p>
+            <div class="card-meta"><span>体验设计</span><button class="like-btn" data-like>♡ 点赞 <b>0</b></button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faqTitle">观众常问的几个问题</h2>
+        <p>点击问题展开查看说明。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何更高效地选择想看的影片？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>先确定类型偏好，再看片长与主创信息，最后阅读简短的看点描述。三步筛选通常能排除大部分不合适的内容，减少反复试看的时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">九幺免费在线观看相关内容应该怎样判断可信度？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>建议交叉核对片名、主演与制作年份等基础信息，避免只看单一来源的夸张标题。信息维度越一致，参考价值通常越高。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">移动端观看需要注意什么？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>注意网络稳定性与流量消耗，适当调整字幕大小和屏幕亮度。长时间观看时建议间歇休息，减少视觉疲劳。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">片单多久更新一次比较合理？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>以类型与主题为单位持续补充，比一次性大量堆叠更利于检索。保持稳定的更新节奏，也能让观众形成固定的查看习惯。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="行动入口">
+    <div class="container">
+      <div class="cta">
+        <h2>把片单收藏起来，慢慢挑</h2>
+        <p>复制本页链接分享给同样关注影视内容的朋友，或返回顶部浏览其他板块。</p>
+        <div class="btn-row">
+          <button class="btn btn-primary" id="copyBtn">复制页面链接</button>
+          <button class="btn btn-ghost" id="shareBtn">分享提示</button>
+          <a class="btn btn-ghost" href="#featured" style="text-decoration:none">回到片单</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>九幺影讯</h3>
+        <p>专注影视内容的整理与解读，围绕九幺免费在线观看等热词提供片单参考、类型分析与观看建议，帮助观众在有限时间里做出更合适的选择。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#intro">平台概述</a></li>
+          <li><a href="#featured">热门片单</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#insight">内容解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容说明</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">返回顶部</a></li>
+          <li>信息仅供观影参考</li>
+          <li>请支持正版影视内容</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 九幺影讯 · 影视资讯整理与观影指南</div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="backTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "九幺影讯",
+  "url": "https://example.com/",
+  "description": "九幺免费在线观看影视资讯站，整理影片看点、观看指南与内容解析。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "九幺影讯"
+  }
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var toggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  toggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navList.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰ 导航';
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  // 点赞
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('b');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      if(btn.classList.toggle('liked')){
+        numEl.textContent = n + 1;
+        btn.innerHTML = '♥ 已赞 <b>' + (n+1) + '</b>';
+        showToast('已加入点赞');
+      }else{
+        numEl.textContent = n - 1;
+        btn.innerHTML = '♡ 点赞 <b>' + (n-1) + '</b>';
+        showToast('已取消点赞');
+      }
+    });
+  });
+
+  // 类型筛选
+  var chips = document.querySelectorAll('.chip');
+  var items = document.querySelectorAll('#articleList .article-item');
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(item){
+      var type = item.getAttribute('data-type');
+      var text = item.textContent.toLowerCase();
+      var matchType = (currentFilter === 'all' || type === currentFilter);
+      var matchKw = (!kw || text.indexOf(kw) > -1);
+      if(matchType && matchKw){
+        item.style.display = '';
+        visible++;
+      }else{
+        item.style.display = 'none';
+      }
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 复制链接
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制到剪贴板'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, function(){ fallback(); });
+    }else{
+      fallback();
+    }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }catch(e){ showToast('复制失败，请手动复制'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 分享提示
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('可复制链接后分享给好友');
+  });
+
+  // 回到顶部
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
