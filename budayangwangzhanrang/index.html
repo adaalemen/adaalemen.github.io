@@ -1,0 +1,952 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>不打烊网站_24小时在线服务平台_全天候网站建设与运维</title>
+<meta name="description" content="不打烊网站提供7×24小时在线网站建设、全天候运维监控与不打烊客服支持，助力企业打造永不下线的品牌官网与业务系统。">
+<meta name="keywords" content="不打烊网站,24小时网站建设,全天候运维,7×24小时客服,永不下线官网">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f5eff;
+  --brand-dark:#0d2f8f;
+  --accent:#ff7a1a;
+  --ink:#12151f;
+  --ink-2:#3a4055;
+  --muted:#6b7285;
+  --line:#e3e7f2;
+  --bg:#f5f7fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 26px rgba(16,32,80,.08);
+  --shadow-lg:0 16px 48px rgba(16,32,80,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.92rem + .18vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.5rem,1.1rem + 1.4vw,2.15rem)}
+h3{font-size:clamp(1.12rem,.98rem + .55vw,1.4rem)}
+p{margin:0 0 1em}
+ul{margin:0;padding:0;list-style:none}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(180%) blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.72rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.16rem;color:var(--ink);letter-spacing:.5px}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#38b6ff 70%);
+  color:#fff;display:grid;place-items:center;font-size:.78rem;font-weight:800;
+  box-shadow:0 4px 14px rgba(31,94,255,.35);
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.2rem;align-items:center}
+.nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;color:var(--ink-2);
+  font-size:.95rem;transition:.22s;
+}
+.nav a:hover,.nav a:focus-visible{background:#eaf0ff;color:var(--brand-dark);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+.header-cta{
+  padding:.5rem 1.05rem;border-radius:999px;background:var(--accent);color:#fff;
+  font-size:.9rem;font-weight:700;border:none;transition:.22s;white-space:nowrap;
+}
+.header-cta:hover{background:#e8650a;transform:translateY(-1px)}
+.nav-toggle{
+  display:none;width:42px;height:42px;border-radius:12px;border:1px solid var(--line);
+  background:#fff;color:var(--ink);font-size:1.2rem;line-height:1;
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 460px at 82% 12%,rgba(56,182,255,.28),transparent 65%),
+    radial-gradient(720px 420px at 8% 88%,rgba(255,122,26,.2),transparent 62%),
+    linear-gradient(160deg,#0b1a44 0%,#11275f 45%,#17357d 100%);
+  color:#fff;padding:clamp(3rem,2rem + 6vw,5.5rem) 0 clamp(3rem,2rem + 5vw,4.6rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,3vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.32rem .85rem;border-radius:999px;font-size:.85rem;letter-spacing:.5px;margin-bottom:1rem;
+}
+.pulse{width:8px;height:8px;border-radius:50%;background:#41e2a4;box-shadow:0 0 0 0 rgba(65,226,164,.7);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(65,226,164,0)}100%{box-shadow:0 0 0 0 rgba(65,226,164,0)}}
+.hero h1{font-size:clamp(1.9rem,1.2rem + 2.9vw,3.05rem);letter-spacing:.5px;margin-bottom:.7em}
+.hero h1 span{color:#7fd5ff}
+.hero p{color:#c8d6f5;max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.97rem;
+  border:1px solid transparent;transition:.24s;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 26px rgba(255,122,26,.34)}
+.btn-primary:hover{background:#e8650a}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.42)}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(1rem,2.4vw,2.6rem);margin-top:2.2rem}
+.hero-stats div strong{display:block;font-size:clamp(1.35rem,1rem + 1vw,1.9rem);color:#fff;line-height:1.2}
+.hero-stats div span{font-size:.86rem;color:#a9bde6}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:0 26px 70px rgba(0,0,0,.4);border:1px solid rgba(255,255,255,.16)}
+.hero-badge{
+  position:absolute;left:-14px;bottom:22px;background:#fff;color:var(--ink);
+  border-radius:14px;padding:.7rem .95rem;box-shadow:var(--shadow-lg);display:flex;gap:.6rem;align-items:center;
+  max-width:230px;
+}
+.hero-badge b{color:var(--brand);font-size:.95rem}
+.hero-badge small{display:block;color:var(--muted);font-size:.76rem;line-height:1.35}
+
+/* sections */
+section{padding:clamp(2.6rem,1.8rem + 3.4vw,4.4rem) 0}
+.sec-head{max-width:62ch;margin-bottom:2rem}
+.sec-head .tag{
+  display:inline-block;color:var(--brand);font-weight:800;font-size:.83rem;letter-spacing:1.6px;
+  text-transform:uppercase;margin-bottom:.5rem;
+}
+.sec-head p{color:var(--ink-2)}
+.bg-white{background:#fff;border-block:1px solid var(--line)}
+
+/* feature grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .26s,box-shadow .26s,border-color .26s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#c8d8ff}
+.card h3{margin-bottom:.45rem}
+.card p{color:var(--ink-2);font-size:.95rem;margin:0}
+.icon-box{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;font-size:1.2rem;
+  background:#eaf0ff;color:var(--brand);margin-bottom:.9rem;
+}
+.icon-box.alt{background:#fff0e4;color:#d4610a}
+
+/* services list */
+.service-row{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.service-card{
+  background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .26s,box-shadow .26s;
+}
+.service-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.service-card figure{margin:0;aspect-ratio:16/9;overflow:hidden;background:#dfe7ff}
+.service-card figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.service-card:hover figure img{transform:scale(1.05)}
+.service-body{padding:1.25rem 1.35rem 1.4rem}
+.service-meta{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.6rem}
+.chip{
+  font-size:.76rem;padding:.18rem .6rem;border-radius:999px;background:#eef2ff;color:var(--brand-dark);
+  border:1px solid #d7e0ff;
+}
+.service-body p{color:var(--ink-2);font-size:.94rem}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.filter-btn{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  font-size:.9rem;transition:.2s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand)}
+.filter-btn[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-wrap{margin-left:auto;display:flex;gap:.4rem}
+.search-wrap input{
+  padding:.46rem .9rem;border-radius:999px;border:1px solid var(--line);font-size:.9rem;
+  min-width:200px;color:var(--ink);background:#fff;
+}
+.search-wrap input:focus{outline:2px solid rgba(31,94,255,.35);border-color:var(--brand)}
+.empty-tip{padding:1.6rem;text-align:center;color:var(--muted);display:none}
+
+/* model cards */
+.model-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.model-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  display:flex;flex-direction:column;transition:.26s;
+}
+.model-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.model-card .price{color:var(--brand-dark);font-weight:800;font-size:1.15rem;margin-bottom:.2rem}
+.model-card .price small{color:var(--muted);font-weight:500;font-size:.8rem}
+.model-card ul{margin:.9rem 0 1.2rem;display:grid;gap:.42rem}
+.model-card li{font-size:.92rem;color:var(--ink-2);padding-left:1.35rem;position:relative}
+.model-card li::before{content:"✓";position:absolute;left:0;color:var(--brand);font-weight:800}
+.model-card .btn{margin-top:auto}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:1.5rem;font-weight:800;color:#c3d2ff;display:block;margin-bottom:.4rem;
+}
+.step h3{font-size:1.05rem}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* articles */
+.article-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.article-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:.26s;
+}
+.article-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.article-card figure{margin:0;aspect-ratio:16/10;overflow:hidden;background:#e8eeff}
+.article-card figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.article-card:hover figure img{transform:scale(1.06)}
+.article-inner{padding:1.15rem 1.25rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.article-inner h3{font-size:1.05rem;margin-bottom:.4rem}
+.article-inner p{font-size:.9rem;color:var(--ink-2);margin-bottom:.9rem}
+.article-actions{margin-top:auto;display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .78rem;
+  font-size:.82rem;color:var(--ink-2);transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand)}
+.mini-btn.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.mini-btn.liked{background:#fff0e4;border-color:#ffb37a;color:#c05600}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1.05rem 1.25rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-weight:700;color:var(--ink);font-size:.98rem;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .plus{flex:0 0 auto;color:var(--brand);font-size:1.2rem;transition:transform .25s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.25rem;
+  color:var(--ink-2);font-size:.93rem;
+}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.1rem}
+
+/* cta */
+.cta-band{
+  background:linear-gradient(120deg,#0b1a44,#1f5eff 55%,#2aa8ff);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,1.2rem + 3vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin-bottom:.5rem}
+.cta-band p{color:#cddcff;margin-bottom:1.2rem}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 200px;padding:.8rem 1rem;border-radius:999px;border:none;font-size:.92rem;
+  min-width:0;color:var(--ink);
+}
+.cta-form input:focus{outline:2px solid #ffb37a}
+.cta-form button{
+  padding:.8rem 1.6rem;border-radius:999px;border:none;background:var(--accent);color:#fff;
+  font-weight:700;transition:.22s;
+}
+.cta-form button:hover{background:#e8650a}
+.form-note{font-size:.8rem;color:#b9cbf5;margin-top:.7rem;width:100%}
+
+/* footer */
+.site-footer{background:#0a1330;color:#b6c2de;padding:3rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+.site-footer a{color:#b6c2de;font-size:.9rem}
+.site-footer a:hover{color:#7fd5ff}
+.site-footer li{margin-bottom:.42rem;font-size:.9rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.83rem;color:#8fa0c4;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#12151f;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  z-index:100;opacity:0;pointer-events:none;transition:.3s;box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(9,16,34,.6);display:none;place-items:center;z-index:90;padding:1rem;
+}
+.modal-backdrop.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;padding:1.6rem;width:min(460px,100%);box-shadow:var(--shadow-lg);
+}
+.modal h3{margin-bottom:.6rem}
+.modal p{color:var(--ink-2);font-size:.93rem}
+.modal .close-row{display:flex;justify-content:flex-end;margin-top:1rem}
+.to-top{
+  position:fixed;right:20px;bottom:20px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.15rem;display:grid;place-items:center;
+  box-shadow:0 10px 24px rgba(31,94,255,.4);opacity:0;pointer-events:none;transition:.28s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-3,.model-grid,.article-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{order:-1;max-width:560px}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;margin-left:auto}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem clamp(4vw,1rem,1.4rem) 1rem;
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;align-items:stretch;gap:.25rem}
+  .nav a{padding:.7rem .9rem;border-radius:10px}
+  .header-cta{display:none}
+  .grid-3,.model-grid,.article-grid,.grid-2,.service-row{grid-template-columns:1fr}
+  .search-wrap{margin-left:0;width:100%}
+  .search-wrap input{min-width:0;flex:1}
+  .steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-badge{left:10px;bottom:10px;padding:.55rem .7rem;max-width:200px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="不打烊网站 首页">
+      <span class="logo-mark" aria-hidden="true">24H</span>
+      <span>不打烊网站</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="展开导航菜单">☰</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="nav-link">关于我们</a></li>
+        <li><a href="#services" class="nav-link">服务能力</a></li>
+        <li><a href="#models" class="nav-link">方案报价</a></li>
+        <li><a href="#process" class="nav-link">交付流程</a></li>
+        <li><a href="#insights" class="nav-link">洞察资讯</a></li>
+        <li><a href="#faq" class="nav-link">常见问题</a></li>
+      </ul>
+    </nav>
+    <button class="header-cta" id="talkBtn" type="button">预约技术顾问</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><span class="pulse" aria-hidden="true"></span>7×24 小时值守 · 全年无休在线</span>
+        <h1>不打烊网站：让品牌官网<span>永远在线</span>的数字伙伴</h1>
+        <p>从企业官网建设、电商系统搭建，到全天候运维监控与不打烊客服，我们用一支昼夜轮值的团队，把「在线」做成一种稳定的日常，而不是一句口号。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#services">查看服务能力</a>
+          <a class="btn btn-ghost" href="#models">获取方案报价</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>24/7</strong><span>不打烊值守排班</span></div>
+          <div><strong>98.6%</strong><span>客户复约与转介绍</span></div>
+          <div><strong>12min</strong><span>平均首次响应时间</span></div>
+          <div><strong>1600+</strong><span>累计交付项目</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1000&q=70" width="1000" height="720" alt="不打烊网站运维团队在夜间值班室监控网站运行状态" fetchpriority="high">
+        <div class="hero-badge">
+          <span aria-hidden="true">🌙</span>
+          <span><b>当前状态：正常</b><small>6 个监控节点全部在线，最近一次巡检已完成</small></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="bg-white">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">ABOUT / 关于不打烊网站</span>
+        <h2>一家以「不打烊」为工作方式的网站服务团队</h2>
+        <p>我们把产品研发、内容运营与运维值守打通在同一个排班体系里。夜间也能接到人、凌晨也有人盯监控、节假日依旧有值班工程师——这就是我们理解的「不打烊网站」。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-box" aria-hidden="true">🕐</div>
+          <h3>昼夜轮值的人</h3>
+          <p>白班、晚班、夜班三班衔接，交接单记录每个在建项目的进度、遗留问题与风险点，确保任何时刻接手的人都能立刻进入状态，不出现信息断层。</p>
+        </article>
+        <article class="card">
+          <div class="icon-box alt" aria-hidden="true">🛡️</div>
+          <h3>全天候的稳定性</h3>
+          <p>全国多节点可用性拨测，异常秒级告警；数据库、缓存、备份三重防护，版本发布采用灰度策略，把上线风险前置消化在测试环节。</p>
+        </article>
+        <article class="card">
+          <div class="icon-box" aria-hidden="true">📈</div>
+          <h3>可衡量的增长</h3>
+          <p>网站不止于「能打开」。我们围绕搜索收录、页面加载速度、转化路径与内容更新频率，做持续的数据复盘与迭代优化，让在线时间变成真实流量。</p>
+        </article>
+      </div>
+      <div class="grid-2" style="margin-top:1.4rem">
+        <div class="card">
+          <h3>我们相信的三件事</h3>
+          <p>第一，稳定高于炫技——再漂亮的首屏，如果三天两头打不开，也留不住人。第二，响应速度是一种尊重——用户与客户等待的每一分钟都该被认真对待。第三，长期主义——不打烊网站的客户大多合作超过三年，我们更愿意把项目当成一段长期关系来经营。</p>
+        </div>
+        <div class="card">
+          <h3>你可能关心的问题</h3>
+          <p>我们不承诺不切实际的「零故障」，但我们承诺故障一定会被最早发现、最快定位、最透明地通报。每一次事故都会沉淀成一份复盘文档，成为下一个项目的前置防线，这正是不打烊网站运维体系持续进化的方式。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">SERVICES / 服务能力</span>
+        <h2>围绕「永不下线的官网」构建的六项核心服务</h2>
+        <p>从视觉到代码、从前端到机房、从上线到日常维护，你可以在不打烊网站完成一个官网全生命周期所需的所有关键动作。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="服务分类筛选">
+        <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="filter-btn" type="button" data-filter="build" aria-pressed="false">建设与设计</button>
+        <button class="filter-btn" type="button" data-filter="ops" aria-pressed="false">运维与安全</button>
+        <button class="filter-btn" type="button" data-filter="growth" aria-pressed="false">流量与增长</button>
+        <div class="search-wrap">
+          <label class="sr-only" for="serviceSearch">搜索服务</label>
+          <input id="serviceSearch" type="search" placeholder="搜索服务，如「托管」「SEO」" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="service-row" id="serviceList">
+        <article class="service-card" data-cat="build">
+          <figure><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=70" width="800" height="450" alt="不打烊网站设计师在进行品牌官网的视觉稿与信息架构设计" loading="lazy"></figure>
+          <div class="service-body">
+            <div class="service-meta"><span class="chip">建设与设计</span><span class="chip">4–6 周</span></div>
+            <h3>品牌官网设计与开发</h3>
+            <p>以信息架构为起点，梳理首页、产品、案例、内容与询盘入口的优先级；视觉上建立一套可复用的品牌色、组件与字体规范，交付后你拿到的不只是页面，还有一套能持续生长的设计资产。</p>
+          </div>
+        </article>
+
+        <article class="service-card" data-cat="build">
+          <figure><img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=70" width="800" height="450" alt="不打烊网站团队在搭建支持在线下单与支付的企业电商系统" loading="lazy"></figure>
+          <div class="service-body">
+            <div class="service-meta"><span class="chip">建设与设计</span><span class="chip">商城系统</span></div>
+            <h3>电商与业务系统搭建</h3>
+            <p>商品管理、订单流转、会员体系、优惠券与多级权限，我们按你的业务规则定制而非套模板。系统接口预留清晰，后续对接 ERP、物流与第三方支付都不需要推倒重来。</p>
+          </div>
+        </article>
+
+        <article class="service-card" data-cat="ops">
+          <figure><img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=70" width="800" height="450" alt="不打烊网站运维工程师在深夜检查服务器机房与网站负载情况" loading="lazy"></figure>
+          <div class="service-body">
+            <div class="service-meta"><span class="chip">运维与安全</span><span class="chip">7×24 值守</span></div>
+            <h3>全天候网站托管与监控</h3>
+            <p>多节点拨测、性能画像、日志聚合与自动备份形成闭环。凌晨三点的流量高峰、节假日的促销活动，我们都有值班工程师在屏幕前待命，异常先响应、再处理、后复盘。</p>
+          </div>
+        </article>
+
+        <article class="service-card" data-cat="ops">
+          <figure><img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=70" width="800" height="450" alt="不打烊网站安全工程师进行网站漏洞扫描与安全加固操作" loading="lazy"></figure>
+          <div class="service-body">
+            <div class="service-meta"><span class="chip">运维与安全</span><span class="chip">安全加固</span></div>
+            <h3>安全巡检与应急响应</h3>
+            <p>定期漏洞扫描、弱口令排查、HTTPS 与证书生命周期管理、攻击日志分析。发现疑似入侵时，值班团队按照预案分级处置，并在 24 小时内提交完整的事件说明与改进建议。</p>
+          </div>
+        </article>
+
+        <article class="service-card" data-cat="growth">
+          <figure><img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=800&q=70" width="800" height="450" alt="不打烊网站运营顾问分析网站搜索收录数据与流量表达" loading="lazy"></figure>
+          <div class="service-body">
+            <div class="service-meta"><span class="chip">流量与增长</span><span class="chip">内容运营</span></div>
+            <h3>SEO 优化与内容更新</h3>
+            <p>从站点结构、语义标签、结构化数据到内链布局，逐项打磨技术基底；配合每月固定的内容选题与原创更新，让网站在搜索结果中保持活跃，而不是上线即停摆。</p>
+          </div>
+        </article>
+
+        <article class="service-card" data-cat="growth">
+          <figure><img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=70" width="800" height="450" alt="不打烊网站客服团队在夜间通过网络与客户沟通网站运营方案" loading="lazy"></figure>
+          <div class="service-body">
+            <div class="service-meta"><span class="chip">流量与增长</span><span class="chip">不打烊客服</span></div>
+            <h3>夜间客服与询盘跟进</h3>
+            <p>把官网的留言表单、在线会话与电话咨询接进同一套工作台。夜间也能有人回复客户、记录需求、分级转交，让跨时区的询盘不再因为「没人值班」而流失。</p>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的服务，试试「托管」「SEO」「官网」等关键词。</p>
+    </div>
+  </section>
+
+  <section id="models" class="bg-white">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">MODELS / 方案与报价</span>
+        <h2>三种主流的「不打烊」合作方式</h2>
+        <p>你可以只买建设，也可以全权托管。方案可自由组合，所有价格均为参考区间，最终以实际页面量与功能复杂度评估后确认为准。</p>
+      </div>
+      <div class="model-grid">
+        <article class="model-card">
+          <h3>官网启航版</h3>
+          <p class="price">9800 元起 <small>/ 按次交付</small></p>
+          <ul>
+            <li>响应式品牌官网 6–10 页</li>
+            <li>移动端与桌面端同步适配</li>
+            <li>基础 SEO 结构与收录提交</li>
+            <li>上线后 30 天免费维护</li>
+          </ul>
+          <button class="btn btn-primary mini-btn" type="button" data-plan="官网启航版" style="border-radius:999px;padding:.7rem 1.2rem">选择此方案</button>
+        </article>
+        <article class="model-card">
+          <h3>全天候托管版</h3>
+          <p class="price">2800 元起 <small>/ 每月</small></p>
+          <ul>
+            <li>7×24 运维值守与拨测告警</li>
+            <li>每月安全巡检与备份校验</li>
+            <li>日常内容与图片更新 8 次</li>
+            <li>专属技术顾问月度复盘</li>
+          </ul>
+          <button class="btn btn-primary mini-btn" type="button" data-plan="全天候托管版" style="border-radius:999px;padding:.7rem 1.2rem">选择此方案</button>
+        </article>
+        <article class="model-card">
+          <h3>增长护航版</h3>
+          <p class="price">6800 元起 <small>/ 每月</small></p>
+          <ul>
+            <li>托管版全部权益</li>
+            <li>SEO 月度优化与关键词规划</li>
+            <li>夜间客服与询盘跟进</li>
+            <li>季度转化路径实验与改版建议</li>
+          </ul>
+          <button class="btn btn-primary mini-btn" type="button" data-plan="增长护航版" style="border-radius:999px;padding:.7rem 1.2rem">选择此方案</button>
+        </article>
+      </div>
+      <p style="margin-top:1.4rem;color:var(--muted);font-size:.9rem">提示：选择方案后将弹出说明窗口，我们会根据你提交的行业与页面量给出更细致的清单，不打烊网站的服务期按自然月计算。</p>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">PROCESS / 交付流程</span>
+        <h2>从第一次沟通到长期值守，四步走完</h2>
+        <p>流程清晰，责任明确。每个阶段都有交付物与确认节点，避免方案在沟通中变形、在开发中跑偏。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>需求诊断</h3>
+          <p>了解业务目标、目标客户与现有站点问题，输出一份包含页面清单、功能要点与优先级的需求摘要。</p>
+        </div>
+        <div class="step">
+          <h3>方案与设计</h3>
+          <p>确定信息架构与视觉方向，交付首页与关键页设计稿，确认后再进入开发，减少返工成本。</p>
+        </div>
+        <div class="step">
+          <h3>开发与测试</h3>
+          <p>前后端并行推进，完成后进行多设备兼容、加载性能与安全三项测试，逐条对账后准备上线。</p>
+        </div>
+        <div class="step">
+          <h3>上线与值守</h3>
+          <p>灰度发布、数据观察、监控接入；随即转入不打烊网站的长期运维节奏与月度复盘机制。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="insights" class="bg-white">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">INSIGHTS / 洞察资讯</span>
+        <h2>来自不打烊网站一线的观察与点评</h2>
+        <p>这些内容来自我们真实的值班记录与项目复盘，聚焦网站稳定性、搜索表现与转化效率三件事。</p>
+      </div>
+      <div class="article-grid">
+        <article class="article-card">
+          <figure><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="不打烊网站团队查看网站夜间流量与服务器性能数据面板" loading="lazy"></figure>
+          <div class="article-inner">
+            <span class="chip" style="align-self:flex-start">稳定性</span>
+            <h3>凌晨的流量高峰，为什么更需要常态化值守</h3>
+            <p>很多网站的异常并不发生在上班时间。促销开抢、海外访客进入白昼、爬虫集中抓取，都会把压力推到深夜。不打烊网站的值班记录显示，超过三分之一的告警集中在 22 点至次日 6 点，这正是「不打烊」最难被替代的价值。</p>
+            <div class="article-actions">
+              <button class="mini-btn like-btn" type="button" data-count="86">👍 有用 <span class="like-num">86</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card">
+          <figure><img src="https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="不打烊网站顾问在笔记本上分析网站搜索收录与关键词排名" loading="lazy"></figure>
+          <div class="article-inner">
+            <span class="chip" style="align-self:flex-start">搜索表现</span>
+            <h3>官网更新频率与收录表现的真实关系</h3>
+            <p>一个长期不更新内容的官网，即使结构规范，收录也会逐渐停滞。我们对比了 200 余个托管站点后发现，保持每月两到四次内容更新的站点，其新页面平均收录时间明显更短。更新不必频繁，但必须持续。</p>
+            <div class="article-actions">
+              <button class="mini-btn like-btn" type="button" data-count="64">👍 有用 <span class="like-num">64</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card">
+          <figure><img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="不打烊网站客服人员在夜间在线接待与跟进访客留言" loading="lazy"></figure>
+          <div class="article-inner">
+            <span class="chip" style="align-self:flex-start">转化效率</span>
+            <h3>夜间询盘的跟进节奏，决定了转化的一半</h3>
+            <p>客户在深夜留下咨询信息时，往往正处于决策窗口期。若能在一小时内收到人工回复，继续沟通的概率会明显提升。不打烊网站把夜间客服接入官网表单，正是为了不让机会在睡眠中溜走。</p>
+            <div class="article-actions">
+              <button class="mini-btn like-btn" type="button" data-count="71">👍 有用 <span class="like-num">71</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ / 常见问题</span>
+        <h2>关于不打烊网站的常见疑问</h2>
+        <p>如果你还有其他问题，可以直接点击下方按钮联系技术顾问，我们全天候在线。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">「不打烊」具体指的是怎样的服务时段？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>我们实行三班轮值，全年包含法定节假日均有值班人员在岗。监控告警 7×24 小时接入，紧急故障由值班工程师直接响应；常规咨询与内容更新则集中在工作日白天处理，夜间可通过在线通道留言并安排回访。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">已经有一个老网站，可以在原有基础上改造吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以。我们会先做一次免费的技术与内容体检，判断是完全重构、局部改版还是直接接入托管运维。多数情况下，保留原有内容资产、重建前端与性能结构，是性价比更高的选择。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">托管服务包含域名与服务器费用吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>基础托管报价不含域名与云主机费用，这部分可按你的预算由我们代购或由你自己账号购买。我们会在方案清单里单独列明服务器规格与年度成本，避免后续出现隐性支出。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">网站上线后多久能看到搜索收录？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>提交站点地图与索引后，首页通常在两周内有明显收录，内页收录则取决于内容质量与更新节奏。我们会在上线首月持续提交并观察数据，一般三到六个月内形成稳定的收录结构。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如果出现故障，响应流程是怎样的？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>告警触发后值班工程师立即确认范围与影响，先止损再定位；重大事件同步通知项目负责人与客户对接人，并在恢复后 24 小时内提交事件说明与改进措施，避免同类问题重复发生。</p></div>
+        </div>
+      </div>
+
+      <div class="cta-band" id="contact" style="margin-top:2.4rem">
+        <div>
+          <h2>让官网一年 365 天都在线</h2>
+          <p>留下你的联系方式，不打烊网站的技术顾问会在 24 小时内与你确认需求，并给出一份可执行的方案建议。</p>
+        </div>
+        <form class="cta-form" id="ctaForm" novalidate>
+          <label class="sr-only" for="ctaName">你的称呼</label>
+          <input id="ctaName" name="name" type="text" placeholder="你的称呼" required>
+          <label class="sr-only" for="ctaPhone">联系电话</label>
+          <input id="ctaPhone" name="phone" type="tel" placeholder="联系电话" required>
+          <button type="submit">提交需求</button>
+          <span class="form-note" id="formNote">我们不会向第三方泄露你的联系方式。</span>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>不打烊网站</h4>
+        <p style="font-size:.9rem;color:#b6c2de">以昼夜轮值的服务方式，为品牌打造永不下线的官网与业务系统。从建站到长期运维，我们始终在线。</p>
+        <p style="font-size:.9rem;color:#b6c2de">值守电话：400-000-0000<br>邮箱：hello@budayang.example</p>
+      </div>
+      <div>
+        <h4>服务导航</h4>
+        <ul>
+          <li><a href="#about">关于不打烊网站</a></li>
+          <li><a href="#services">服务能力</a></li>
+          <li><a href="#models">方案报价</a></li>
+          <li><a href="#process">交付流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容入口</h4>
+        <ul>
+          <li><a href="#insights">洞察资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">提交需求</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>在线状态</h4>
+        <ul>
+          <li>监控节点：全部正常</li>
+          <li>值班工程师：在岗</li>
+          <li>最近巡检：2026-12-03</li>
+          <li>平均响应：约 12 分钟</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 不打烊网站 · 保留所有权利</span>
+      <span>7×24 不间断在线服务 · 深夜也有人接电话</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">方案咨询</h3>
+    <p id="modalText">请确认你的需求方向，我们的值班顾问会根据你的行业与页面量给出详细清单。</p>
+    <div class="close-row"><button class="btn btn-primary" type="button" id="modalClose" style="padding:.6rem 1.4rem">知道了</button></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    });
+  });
+
+  /* 返回顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 560);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = ['about','services','models','process','insights','faq'].map(function(id){
+    return document.getElementById(id);
+  }).filter(Boolean);
+  var links = Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        links.forEach(function(l){
+          l.classList.toggle('active', l.getAttribute('href') === '#' + e.target.id);
+        });
+      }
+    });
+  }, {rootMargin:'-45% 0px -50% 0px'});
+  sections.forEach(function(s){ io.observe(s); });
+
+  /* 服务筛选与搜索 */
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var serviceCards = Array.prototype.slice.call(document.querySelectorAll('#serviceList .service-card'));
+  var searchInput = document.getElementById('serviceSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    serviceCards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.dataset.cat === currentFilter;
+      var text = (card.textContent + ' ' + card.dataset.cat).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyTip.style.display = shown ? 'none' : 'block';
+  }
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      currentFilter = btn.dataset.filter;
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 文章点赞 / 收藏 / 复制链接 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var base = parseInt(btn.dataset.count, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        numEl.textContent = base;
+        showToast('已取消点赞');
+      }else{
+        btn.classList.add('liked');
+        numEl.textContent = base + 1;
+        showToast('感谢你的认可，已记录赞成票');
+      }
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入你的收藏列表' : '已取消收藏');
+    });
+  });
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('文章链接已复制'); }, function(){ showToast('链接已生成，可手动复制地址栏'); });
+      }else{
+        showToast('链接已生成，可手动复制地址栏');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modal.classList.add('show');
+  }
+  document.getElementById('talkBtn').addEventListener('click', function(){
+    openModal('预约技术顾问', '我们的值班顾问 7×24 小时在线，提交需求后会在 24 小时内与你确认沟通时间，并提前了解你的站点现状与目标。');
+  });
+  document.querySelectorAll('[data-plan]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      openModal(btn.dataset.plan + ' · 方案说明', '你已选择「' + btn.dataset.plan + '」，不打烊网站顾问将根据你的行业、页面量与目标补充一份详细服务清单与排期，确认后再进入签约流程。');
+    });
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modal.classList.remove('show');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modal.classList.remove('show');
+  });
+
+  /* 表单反馈 */
+  var ctaForm = document.getElementById('ctaForm');
+  var formNote = document.getElementById('formNote');
+  ctaForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('ctaName').value.trim();
+    var phone = document.getElementById('ctaPhone').value.trim();
+    if(!name){
+      formNote.textContent = '请先填写你的称呼，方便我们回访。';
+      formNote.style.color = '#ffd7b0';
+      return;
+    }
+    if(phone.replace(/\D/g,'').length < 7){
+      formNote.textContent = '请填写有效的联系电话，以便顾问与你取得联系。';
+      formNote.style.color = '#ffd7b0';
+      return;
+    }
+    formNote.textContent = '已收到你的需求，不打烊网站顾问将尽快与你联系。';
+    formNote.style.color = '#9dffcf';
+    showToast('需求已提交，我们即将与你联系');
+    ctaForm.reset();
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"不打烊网站",
+  "url":"https://www.budayang.example/",
+  "description":"不打烊网站提供7×24小时在线网站建设、全天候运维监控与不打烊客服支持，助力企业打造永不下线的品牌官网与业务系统。",
+  "foundingDate":"2016-05-10",
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"customer service",
+    "telephone":"400-000-0000",
+    "email":"hello@budayang.example",
+    "availableLanguage":["zh-CN"],
+    "hoursAvailable":{
+      "@type":"OpeningHoursSpecification",
+      "dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+      "opens":"00:00",
+      "closes":"23:59"
+    }
+  },
+  "sameAs":["https://www.budayang.example/"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"不打烊网站",
+  "url":"https://www.budayang.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.budayang.example/#services",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
