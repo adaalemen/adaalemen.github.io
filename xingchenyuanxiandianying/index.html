@@ -1,0 +1,910 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>星辰院线电影免费_最新院线在线观看_电影免费资源指南_星辰院线</title>
+<meta name="description" content="星辰院线聚焦星辰院线电影免费观看指南，整理最新院线片单、在线观看提示、观影攻略与会员资讯，帮助影迷快速找到免费观看渠道。">
+<meta name="keywords" content="星辰院线电影免费,星辰院线,院线电影免费观看,电影免费资源,最新院线片单">
+<meta name="author" content="星辰院线">
+<meta property="og:title" content="星辰院线电影免费_最新院线在线观看_电影免费资源指南_星辰院线">
+<meta property="og:description" content="星辰院线聚焦星辰院线电影免费观看指南，整理最新院线片单、在线观看提示、观影攻略与会员资讯。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2b3a67;
+  --brand-2:#4c6ef5;
+  --accent:#f2a541;
+  --accent-2:#e26d5a;
+  --ink:#1d2433;
+  --muted:#5b6478;
+  --line:#e3e7f0;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(43,58,103,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--brand);letter-spacing:.5px}
+.logo-mark{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;color:#fff;font-size:1rem}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.25rem}
+.nav a{padding:.5rem .8rem;border-radius:8px;color:var(--ink);font-size:.95rem;font-weight:600;transition:background .2s,color .2s}
+.nav a:hover,.nav a:focus{background:#eef2ff;color:var(--brand);text-decoration:none}
+.nav-toggle{display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.5rem .8rem;font-size:.95rem;font-weight:700}
+.header-cta{background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#fff !important;border-radius:999px;padding:.55rem 1.1rem !important}
+.top-search{display:flex;gap:.4rem;align-items:center}
+.top-search input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem .9rem;font-size:.9rem;width:14rem;background:#fff;color:var(--ink);
+}
+.top-search input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(76,110,245,.15)}
+.top-search button{border:0;border-radius:999px;padding:.5rem .9rem;background:var(--brand);color:#fff;font-size:.85rem;font-weight:700}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 85% -10%,rgba(76,110,245,.25),transparent 60%),
+    radial-gradient(700px 400px at 0% 110%,rgba(242,165,65,.22),transparent 60%),
+    linear-gradient(160deg,#20294a 0%,#2b3a67 55%,#3b4d86 100%);
+  color:#fff;
+  padding:4.5rem 0 3.5rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:.45rem;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:.3rem .85rem;font-size:.82rem;letter-spacing:.4px;color:#e8ecff}
+.hero h1{font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.28;margin:.9rem 0 .8rem;font-weight:800;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:#ffd08a}
+.hero p{color:#d7ddf3;font-size:1rem;max-width:44rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  border-radius:999px;padding:.8rem 1.5rem;font-weight:700;font-size:.95rem;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#fff;box-shadow:0 10px 24px rgba(226,109,90,.35)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.10);color:#fff;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:2rem}
+.stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:.9rem 1rem}
+.stat b{display:block;font-size:1.35rem;color:#ffd08a}
+.stat span{font-size:.82rem;color:#cfd6ef}
+.hero-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:1rem;
+  box-shadow:0 20px 50px rgba(0,0,0,.28);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover}
+.hero-card figcaption{font-size:.85rem;color:#cfd6ef;margin-top:.7rem}
+
+/* sections */
+section{padding:3.5rem 0}
+.section-head{max-width:52rem;margin-bottom:1.8rem}
+.section-head .kicker{color:var(--brand-2);font-weight:800;font-size:.82rem;letter-spacing:2px;text-transform:uppercase}
+.section-head h2{font-size:clamp(1.4rem,3vw,2rem);margin:.35rem 0 .6rem;font-weight:800;color:var(--brand)}
+.section-head p{color:var(--muted);margin:0}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(43,58,103,.16);border-color:#cdd7f5}
+.section-alt{background:#eef2fb}
+
+/* filter chips */
+.chips{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid #cfd8f0;background:#fff;color:var(--brand);border-radius:999px;padding:.42rem 1rem;font-size:.88rem;font-weight:700;transition:all .2s;
+}
+.chip:hover{background:#eef2ff}
+.chip.is-active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.filter-note{font-size:.86rem;color:var(--muted);margin:0 0 1.2rem}
+.filter-note strong{color:var(--brand)}
+
+/* film grid */
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.3rem}
+.film-card{overflow:hidden;display:flex;flex-direction:column}
+.film-thumb{position:relative;overflow:hidden}
+.film-thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .35s}
+.film-card:hover .film-thumb img{transform:scale(1.05)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(29,36,51,.82);color:#fff;
+  font-size:.75rem;font-weight:700;padding:.22rem .6rem;border-radius:999px;backdrop-filter:blur(4px)
+}
+.badge.b-free{background:#1f8a5b}
+.badge.b-hot{background:var(--accent-2)}
+.film-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.film-body h3{margin:0;font-size:1.05rem;color:var(--brand);line-height:1.4}
+.film-body p{margin:0;color:var(--muted);font-size:.9rem}
+.meta-row{display:flex;flex-wrap:wrap;gap:.4rem;font-size:.78rem;color:#6b7590}
+.meta-row span{background:#eef2fb;border-radius:999px;padding:.12rem .55rem}
+.card-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.65rem;flex-wrap:wrap}
+.act{
+  border:1px solid #d6def5;background:#fff;color:var(--brand);border-radius:10px;padding:.4rem .68rem;font-size:.82rem;font-weight:700;display:inline-flex;align-items:center;gap:.3rem;transition:all .18s;
+}
+.act:hover{background:#eef2ff;transform:translateY(-1px)}
+.act.is-on{background:var(--accent-2);border-color:var(--accent-2);color:#fff}
+.act.is-like.is-on{background:var(--brand-2);border-color:var(--brand-2)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.3rem;position:relative}
+.step-num{
+  width:38px;height:38px;border-radius:11px;display:grid;place-items:center;font-weight:800;color:#fff;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));margin-bottom:.8rem;
+}
+.step h3{margin:.1rem 0 .45rem;font-size:1.05rem;color:var(--brand)}
+.step p{margin:0;color:var(--muted);font-size:.92rem}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.check-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.65rem}
+.check-list li{display:flex;gap:.6rem;align-items:flex-start;color:var(--muted);font-size:.95rem}
+.check-list li::before{content:"✓";flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:#e6f4ec;color:#1f8a5b;display:grid;place-items:center;font-size:.78rem;font-weight:800;margin-top:.25rem}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:60rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--brand);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .ico{flex:0 0 auto;color:var(--accent-2);font-size:1.1rem;transition:transform .25s}
+.faq-item.is-open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--muted);font-size:.92rem}
+.faq-item.is-open .faq-a{display:block}
+
+/* news */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.3rem}
+.news-item{padding:1.2rem 1.25rem;display:flex;flex-direction:column;gap:.5rem}
+.news-date{font-size:.78rem;font-weight:800;color:var(--accent-2);letter-spacing:.5px}
+.news-item h3{margin:0;font-size:1.02rem;color:var(--brand)}
+.news-item p{margin:0;color:var(--muted);font-size:.9rem}
+
+/* table */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff;box-shadow:var(--shadow)}
+table{width:100%;border-collapse:collapse;min-width:640px}
+th,td{padding:.85rem 1rem;text-align:left;font-size:.9rem;border-bottom:1px solid var(--line)}
+th{background:#eef2fb;color:var(--brand);font-weight:800;white-space:nowrap}
+tbody tr:hover{background:#f7f9ff}
+td:first-child{font-weight:700;color:var(--ink)}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand) 0%,var(--brand-2) 100%);
+  color:#fff;border-radius:20px;padding:2.2rem;display:flex;flex-wrap:wrap;gap:1.4rem;align-items:center;justify-content:space-between;
+}
+.cta-band h2{margin:0 0 .35rem;font-size:clamp(1.2rem,2.6vw,1.7rem)}
+.cta-band p{margin:0;color:#dfe5fb;font-size:.95rem}
+
+/* footer */
+footer{background:#1b2340;color:#c3cbe6;padding:3rem 0 1.5rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem}
+footer a{color:#c3cbe6}
+footer a:hover{color:#ffd08a}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;font-size:.82rem;color:#9aa4c4;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between}
+
+/* toast + modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#1d2433;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);transition:all .28s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{position:fixed;inset:0;background:rgba(20,26,44,.6);display:none;place-items:center;z-index:130;padding:1rem}
+.modal-mask.show{display:grid}
+.modal{background:#fff;border-radius:16px;max-width:560px;width:100%;padding:1.5rem;box-shadow:0 30px 60px rgba(0,0,0,.35);max-height:86vh;overflow:auto}
+.modal h3{margin:0 0 .6rem;color:var(--brand)}
+.modal p{color:var(--muted);font-size:.93rem}
+.modal-close{float:right;border:0;background:#eef2fb;color:var(--brand);border-radius:10px;padding:.35rem .7rem;font-weight:800}
+.modal fieldset{border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem;margin:1rem 0 0}
+.modal label{display:block;font-size:.88rem;color:var(--ink);margin:.4rem 0;font-weight:600}
+.modal input,.modal textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:.55rem .7rem;font-size:.9rem;font-family:inherit;margin-top:.25rem}
+.modal-actions{display:flex;gap:.7rem;justify-content:flex-end;margin-top:1rem}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;display:grid;place-items:center;box-shadow:0 10px 24px rgba(43,58,103,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:110;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .top-search{display:none}
+}
+@media (max-width:768px){
+  .nav{
+    display:none;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem 5vw 1rem;gap:.2rem;
+  }
+  .nav.show{display:flex}
+  .nav a{padding:.7rem .8rem}
+  .nav-toggle{display:inline-block}
+  .hero{padding:3.2rem 0 2.6rem}
+  .hero-stats{grid-template-columns:1fr;gap:.6rem}
+  section{padding:2.6rem 0}
+  .cta-band{padding:1.6rem;border-radius:16px}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="星辰院线首页">
+      <span class="logo-mark" aria-hidden="true">★</span>
+      <span>星辰院线</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#films">免费片单</a>
+      <a href="#guide">观看指南</a>
+      <a href="#tips">观影攻略</a>
+      <a href="#faq">常见问答</a>
+      <a href="#news">影讯速递</a>
+      <a class="header-cta" href="#cta">立即了解</a>
+    </nav>
+    <div class="top-search" role="search">
+      <label for="siteSearch" class="skip">站内搜索</label>
+      <input id="siteSearch" type="search" placeholder="搜索片名或类型">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">★ 2026 年 12 月 · 星辰院线观影专题</span>
+        <h1 id="heroTitle">星辰院线电影免费观看指南：把 <em>院线新片</em> 变成触手可及的日常</h1>
+        <p>星辰院线长期整理院线电影的免费观影信息，帮观众厘清哪些影片进入免费窗口期、哪些平台提供限时免费、哪些观影卡权益最划算。本文从免费片单、观看流程、权益对比到常见问题，一次说清星辰院线电影免费的实用门道。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#films">查看免费片单</a>
+          <a class="btn btn-ghost" href="#guide">了解观看流程</a>
+        </div>
+        <div class="hero-stats" aria-label="平台数据概览">
+          <div class="stat"><b>186+</b><span>已收录免费观影信息</span></div>
+          <div class="stat"><b>36</b><span>覆盖城市观影点位</span></div>
+          <div class="stat"><b>24h</b><span>片单更新响应速度</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="星辰院线影厅内部座椅与银幕，观众正准备观看院线电影" loading="eager" width="900" height="560">
+        <figcaption>星辰院线影厅实景：免费观影场次通常安排在周中白天与会员日。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="films" aria-labelledby="filmsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Free Screenings</div>
+        <h2 id="filmsTitle">星辰院线电影免费片单：本期精选</h2>
+        <p>以下片单按上映档期与免费窗口整理，可用标签筛选快速定位。每部影片均标注免费方式与观影提示，点击卡片上的收藏与点赞可留下你的观影记录。</p>
+      </div>
+
+      <div class="chips" id="filterChips" role="group" aria-label="片单标签筛选">
+        <button class="chip is-active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="free" type="button">限时免费</button>
+        <button class="chip" data-filter="hot" type="button">高口碑</button>
+        <button class="chip" data-filter="family" type="button">合家欢</button>
+        <button class="chip" data-filter="action" type="button">动作大片</button>
+        <button class="chip" data-filter="anime" type="button">动画</button>
+      </div>
+      <p class="filter-note" id="filterNote">当前显示：<strong>全部</strong> 共 <strong id="countNum">6</strong> 部影片。</p>
+
+      <div class="grid-cards" id="filmGrid">
+        <article class="card film-card" data-tags="free hot action">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=700&q=70" alt="星辰院线电影《夜航码头的枪声》海报：夜幕下的港口灯光与货轮剪影" loading="lazy" width="700" height="440">
+            <span class="badge b-free">限时免费</span>
+          </div>
+          <div class="film-body">
+            <h3>夜航码头的枪声</h3>
+            <p>以城市港口为舞台的犯罪悬疑片，节奏紧凑。星辰院线联合合作平台在周四上午场推出免费名额，适合喜欢硬朗叙事的观众。</p>
+            <div class="meta-row"><span>动作</span><span>118 分钟</span><span>免费场·周四</span></div>
+            <div class="card-actions">
+              <button class="act is-like" type="button" data-like="86" aria-pressed="false">♥ 点赞 <span class="n">86</span></button>
+              <button class="act" type="button" data-fav aria-pressed="false">☆ 收藏</button>
+              <button class="act" type="button" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card film-card" data-tags="free family">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" alt="星辰院线合家欢电影《小小放映员》海报：胶片放映机与暖色灯光" loading="lazy" width="700" height="440">
+            <span class="badge b-free">限时免费</span>
+          </div>
+          <div class="film-body">
+            <h3>小小放映员</h3>
+            <p>讲述小镇少年与老放映机之间的温情故事，亲子场次常设免费公益名额。画面柔和，适合带孩子一起认识电影本身。</p>
+            <div class="meta-row"><span>合家欢</span><span>96 分钟</span><span>亲子场</span></div>
+            <div class="card-actions">
+              <button class="act is-like" type="button" data-like="64" aria-pressed="false">♥ 点赞 <span class="n">64</span></button>
+              <button class="act" type="button" data-fav aria-pressed="false">☆ 收藏</button>
+              <button class="act" type="button" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card film-card" data-tags="hot anime">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="星辰院线动画电影《星尘列车》海报：夜色中的列车与电影放映室" loading="lazy" width="700" height="440">
+            <span class="badge b-hot">高口碑</span>
+          </div>
+          <div class="film-body">
+            <h3>星尘列车</h3>
+            <p>手绘质感的原创动画长片，讲述一列只在深夜发车的列车。会员积分可兑换免费观影券，是本季讨论度最高的动画之一。</p>
+            <div class="meta-row"><span>动画</span><span>104 分钟</span><span>积分兑换</span></div>
+            <div class="card-actions">
+              <button class="act is-like" type="button" data-like="128" aria-pressed="false">♥ 点赞 <span class="n">128</span></button>
+              <button class="act" type="button" data-fav aria-pressed="false">☆ 收藏</button>
+              <button class="act" type="button" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card film-card" data-tags="hot action">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=700&q=70" alt="星辰院线动作电影《逆风飞行器》海报：高空飞行器与城市天际线" loading="lazy" width="700" height="440">
+            <span class="badge b-hot">高口碑</span>
+          </div>
+          <div class="film-body">
+            <h3>逆风飞行器</h3>
+            <p>工业设计背景的动作大片，镜头语言扎实。星星期五会员日提供部分免费座位，需提前在线登记，热度较高。</p>
+            <div class="meta-row"><span>动作</span><span>132 分钟</span><span>会员日</span></div>
+            <div class="card-actions">
+              <button class="act is-like" type="button" data-like="97" aria-pressed="false">♥ 点赞 <span class="n">97</span></button>
+              <button class="act" type="button" data-fav aria-pressed="false">☆ 收藏</button>
+              <button class="act" type="button" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card film-card" data-tags="free family anime">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="星辰院线动画电影《会飞的糖纸》海报：影院银幕与观众剪影" loading="lazy" width="700" height="440">
+            <span class="badge b-free">限时免费</span>
+          </div>
+          <div class="film-body">
+            <h3>会飞的糖纸</h3>
+            <p>短篇动画合集，画风轻盈。星辰院线在周末上午安排免费公益专场，适合第一次进影院的小朋友。</p>
+            <div class="meta-row"><span>动画</span><span>78 分钟</span><span>周末公益场</span></div>
+            <div class="card-actions">
+              <button class="act is-like" type="button" data-like="52" aria-pressed="false">♥ 点赞 <span class="n">52</span></button>
+              <button class="act" type="button" data-fav aria-pressed="false">☆ 收藏</button>
+              <button class="act" type="button" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card film-card" data-tags="hot free">
+          <div class="film-thumb">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=70" alt="星辰院线电影《第七个放映日》海报：放映机光束穿过影厅" loading="lazy" width="700" height="440">
+            <span class="badge b-hot">高口碑</span>
+          </div>
+          <div class="film-body">
+            <h3>第七个放映日</h3>
+            <p>关于电影放映员的纪录片式剧情片，细腻克制。合作平台在影片下映后开放限时免费观看窗口，适合影迷补课。</p>
+            <div class="meta-row"><span>剧情</span><span>112 分钟</span><span>下映免费窗口</span></div>
+            <div class="card-actions">
+              <button class="act is-like" type="button" data-like="75" aria-pressed="false">♥ 点赞 <span class="n">75</span></button>
+              <button class="act" type="button" data-fav aria-pressed="false">☆ 收藏</button>
+              <button class="act" type="button" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt" id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">How It Works</div>
+        <h2 id="guideTitle">星辰院线电影免费怎么参与？四步流程</h2>
+        <p>星辰院线电影免费的参与方式并不复杂，关键在于确认场次类型、提前完成登记、携带有效凭证。下面四步覆盖从查场次到入场的完整闭环。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <h3>确认免费场次类型</h3>
+          <p>星辰院线的免费场次主要分为限时免费、公益专场、会员日免费座位与积分兑换四类。不同类型的开放时间、名额数量和入场规则各不相同，先在片单页核对清楚再行动。</p>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <h3>在线登记并锁定名额</h3>
+          <p>进入对应影片的场次页完成登记，填写姓名与联系方式即可。免费名额按先到先得发放，工作日上午场通常登记成功率更高，周末亲子场建议提前两天预约。</p>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <h3>按提示领取电子凭证</h3>
+          <p>登记成功后系统会发放电子凭证，可能是二维码、短码或电子券。请截图保存并在入场前打开，避免因网络问题影响核验。</p>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <h3>提前到场完成核验</h3>
+          <p>建议提前 20 分钟到达影厅，凭电子凭证在自助机或服务台核验取票。免费场次不失约也是参与后续活动的基础，如需取消请至少提前两小时操作。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tips" aria-labelledby="tipsTitle">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <div class="section-head" style="margin-bottom:1rem">
+            <div class="kicker">Watch Smarter</div>
+            <h2 id="tipsTitle">免费观影攻略：把权益用到位</h2>
+            <p>同样是星辰院线电影免费，用对方式能显著提升体验。以下几条经验来自长期观影观众的反馈，覆盖选场、权益与观影习惯三个层面。</p>
+          </div>
+          <ul class="check-list">
+            <li>优先选择周中白天场：免费名额释放更充分，影厅上座率也更舒适。</li>
+            <li>把会员积分和生日权益叠加使用：积分兑换动画场次，生日月可领额外免费券。</li>
+            <li>关注下映后的免费窗口：不少院线影片在正式下映后 15 至 45 天内开放限时免费。</li>
+            <li>亲子场尽量选靠后中间座位：视野完整，孩子也更少受前排遮挡影响。</li>
+            <li>观影前查看片长与分级提示：免费场次同样需要遵守观影秩序与年龄提示。</li>
+            <li>把收藏的片单同步到日历：免费窗口往往只有几天，错过就要等下一次。</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1585647347384-2593bc35786b?auto=format&fit=crop&w=800&q=70" alt="观众在星辰院线影院手持电子票准备核验入场观看免费场次" loading="lazy" width="800" height="600">
+          <figcaption style="font-size:.85rem;color:#5b6478;margin-top:.6rem">电子凭证核验是免费观影流程中最容易疏忽的一步。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt" aria-labelledby="compareTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Benefits</div>
+        <h2 id="compareTitle">四种免费方式对比：哪种更适合你</h2>
+        <p>星辰院线电影免费的路径不止一条。把四类方式放在同一张表里对照，能更快找到匹配自己时间与观影习惯的选项。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="skip">星辰院线电影免费方式对比表</caption>
+          <thead>
+            <tr>
+              <th scope="col">免费方式</th>
+              <th scope="col">开放时间</th>
+              <th scope="col">名额特点</th>
+              <th scope="col">适合人群</th>
+              <th scope="col">注意事项</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>限时免费窗口</td>
+              <td>影片下映后 15–45 天</td>
+              <td>平台端不限座位</td>
+              <td>时间灵活的影迷</td>
+              <td>窗口期较短，需及时观看</td>
+            </tr>
+            <tr>
+              <td>公益专场</td>
+              <td>周末上午固定时段</td>
+              <td>每场约 40 个名额</td>
+              <td>亲子家庭与首次观影者</td>
+              <td>建议提前两天预约</td>
+            </tr>
+            <tr>
+              <td>会员日免费座位</td>
+              <td>每周五会员日</td>
+              <td>需会员身份核验</td>
+              <td>星星期卡、月卡用户</td>
+              <td>热门影片名额紧张</td>
+            </tr>
+            <tr>
+              <td>积分兑换券</td>
+              <td>全月有效</td>
+              <td>按积分兑换，张数有限</td>
+              <td>高频观影的常客</td>
+              <td>兑换后需在有效期使用</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">FAQ</div>
+        <h2 id="faqTitle">星辰院线电影免费常见问答</h2>
+        <p>关于免费场次的预约、核验与取消，观众最常提出的问题集中在这里。点击问题即可展开详细说明。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">星辰院线电影是真的免费吗？<span class="ico">+</span></button>
+          <div class="faq-a">是的。星辰院线电影免费指的是在指定场次、指定窗口期内，观众无需支付票款即可入场。这类场次通常由公益专场、会员权益或平台合作窗口支持，因此名额和时段相对固定。建议以片单标注的免费方式和开放时间为准，避免误判为任意场次都能免费观看。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">免费场次需要提前多久预约？<span class="ico">+</span></button>
+          <div class="faq-a">工作日上午场一般提前一天登记即可，成功率高；周末亲子公益场建议提前两到三天，热门影片的会员日免费座位往往在开放后数小时内售罄。预约成功后会收到电子凭证，请务必按场次时间提前到场核验。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">预约后临时有事能取消吗？<span class="ico">+</span></button>
+          <div class="faq-a">可以。请至少提前两小时在登记页面取消，名额会释放给其他观众。频繁无故失约会降低后续免费场次的预约优先级，这也是免费名额能够持续运转的重要前提。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">儿童参加免费场次有年龄限制吗？<span class="ico">+</span></button>
+          <div class="faq-a">亲子公益场一般允许一名成人携带一名儿童入场，儿童需由成人全程陪同。不同影片会根据内容给出适合观看的建议年龄，请在影片详情页留意分级提示。三岁以下儿童进入放映厅需格外注意观影秩序。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">免费观影可以选座吗？<span class="ico">+</span></button>
+          <div class="faq-a">部分免费场次支持在线选座，部分采用到场领取座位的方式。是否可选座会在场次页明确标注。建议优先选择靠后中间区域，无论出于视野还是观影舒适度，都是比较稳妥的选择。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">积分兑换的免费券会过期吗？<span class="ico">+</span></button>
+          <div class="faq-a">会。积分兑换的观影券通常设有有效期，一般为兑换之日起 30 天内使用。请在兑换成功后立即查看券面有效期，并同步到日历提醒，避免因过期造成积分浪费。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">News</div>
+        <h2 id="newsTitle">星辰院线影讯速递</h2>
+        <p>围绕星辰院线电影免费的最新动向、片单调整与权益更新，这里保持持续记录。以下内容按时间倒序排列。</p>
+      </div>
+      <div class="news-grid">
+        <article class="card news-item">
+          <span class="news-date">2026·12·01</span>
+          <h3>冬季免费窗口期片单公布</h3>
+          <p>星辰院线公布本季度免费窗口期片单，共收录 12 部影片，涵盖动画、剧情与动作类型，窗口期集中在 12 月中旬至 1 月上旬。</p>
+        </article>
+        <article class="card news-item">
+          <span class="news-date">2026·11·26</span>
+          <h3>亲子公益场增设周六上午时段</h3>
+          <p>考虑到家庭观众的时间安排，星辰院线在原有周日场次基础上增设周六上午亲子公益场，名额同步扩容，登记方式保持不变。</p>
+        </article>
+        <article class="card news-item">
+          <span class="news-date">2026·11·18</span>
+          <h3>积分兑换规则优化说明</h3>
+          <p>积分兑换券的有效期延长至 30 天，并新增动画片分类兑换通道，方便观众按类型优先锁定心仪场次。</p>
+        </article>
+        <article class="card news-item">
+          <span class="news-date">2026·11·09</span>
+          <h3>会员日免费座位改为线上登记</h3>
+          <p>会员日免费座位不再现场排队，统一改为线上登记后凭电子凭证入场，登记开放时间固定在每周四晚 20 点。</p>
+        </article>
+        <article class="card news-item">
+          <span class="news-date">2026·10·28</span>
+          <h3>免费场次失约管理细则上线</h3>
+          <p>为了让免费名额流转更顺畅，星辰院线推出失约管理细则，提前两小时取消不影响信用，逾期未核验将累计记录。</p>
+        </article>
+        <article class="card news-item">
+          <span class="news-date">2026·10·15</span>
+          <h3>《第七个放映日》开放下映免费窗口</h3>
+          <p>纪录片式剧情片《第七个放映日》正式开放下映后的限时免费观看窗口，为期 30 天，字幕版本与影厅放映版保持一致。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="cta" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">把星辰院线电影免费场次装进你的观影日历</h2>
+          <p>收藏片单、订阅窗口提醒，下一场免费观影不再错过。支持复制链接与分享给同行的朋友。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+          <button class="btn btn-primary" type="button" id="shareBtn">分享本期片单</button>
+          <button class="btn btn-ghost" type="button" id="topFromCta">返回顶部</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>星辰院线</h3>
+        <p style="font-size:.9rem;color:#a7b0cc;margin:0 0 .8rem">星辰院线是面向影迷的电影观影信息平台，长期整理星辰院线电影免费的场次、权益与攻略，帮助观众用更低的成本看到更好的电影。</p>
+        <p style="font-size:.85rem;color:#8f99b8;margin:0">内容更新：2026 年 12 月 3 日</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#films">免费片单</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#tips">观影攻略</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>观众服务</h3>
+        <ul>
+          <li><a href="#films">场次登记说明</a></li>
+          <li><a href="#guide">电子凭证核验</a></li>
+          <li><a href="#faq">取消与失约规则</a></li>
+          <li><a href="#news">权益更新记录</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li><a href="#cta">影迷投稿入口</a></li>
+          <li><a href="#cta">合作与反馈</a></li>
+          <li><a href="#cta">片单纠错</a></li>
+          <li><a href="#top">回到首页</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 星辰院线 · 星辰院线电影免费观影信息服务</span>
+      <span>观影请遵守影院秩序，免费场次名额以实际开放情况为准。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" type="button" id="modalClose">关闭</button>
+    <h3 id="modalTitle">影迷投稿</h3>
+    <p>发现新的免费窗口或场次变动？欢迎告诉我们，编辑会在核实后更新到片单。</p>
+    <form id="submitForm">
+      <label>片名或场次名称
+        <input type="text" name="title" placeholder="例如：星尘列车 周五会员场" required>
+      </label>
+      <label>说明
+        <textarea name="desc" rows="3" placeholder="简要描述开放时间与免费方式" required></textarea>
+      </label>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" type="button" id="modalCancel" style="color:#2b3a67;border-color:#cfd8f0">取消</button>
+        <button class="btn btn-primary" type="submit">提交</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"星辰院线",
+      "url":"https://www.xingchenyuanyuan.example/",
+      "description":"星辰院线聚焦星辰院线电影免费观看指南，整理最新院线片单、在线观看提示与观影攻略。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "name":"星辰院线",
+      "url":"https://www.xingchenyuanyuan.example/",
+      "description":"面向影迷的电影观影信息平台，长期整理星辰院线电影免费场次与权益。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"星辰院线电影是真的免费吗？","acceptedAnswer":{"@type":"Answer","text":"是的。星辰院线电影免费指在指定场次、指定窗口期内无需支付票款即可入场，名额和时段相对固定。"}},
+        {"@type":"Question","name":"免费场次需要提前多久预约？","acceptedAnswer":{"@type":"Answer","text":"工作日上午场提前一天登记即可，周末亲子公益场建议提前两到三天，会员日免费座位往往数小时内售罄。"}},
+        {"@type":"Question","name":"预约后临时有事能取消吗？","acceptedAnswer":{"@type":"Answer","text":"可以。请至少提前两小时在登记页面取消，名额会释放给其他观众。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('show');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      mainNav.classList.remove('show');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 标签筛选 */
+  var chips=document.querySelectorAll('#filterChips .chip');
+  var cards=document.querySelectorAll('#filmGrid .film-card');
+  var filterNote=document.getElementById('filterNote');
+  var countNum=document.getElementById('countNum');
+  var labelMap={all:'全部',free:'限时免费',hot:'高口碑',family:'合家欢',action:'动作大片',anime:'动画'};
+  function applyFilter(key){
+    var count=0;
+    cards.forEach(function(card){
+      var tags=(card.dataset.tags||'').split(' ');
+      var match=(key==='all')||tags.indexOf(key)>-1;
+      card.style.display=match?'':'none';
+      if(match)count++;
+    });
+    countNum.textContent=count;
+    filterNote.innerHTML='当前显示：<strong>'+labelMap[key]+'</strong> 共 <strong>'+count+'</strong> 部影片。';
+    if(count===0){showToast('该标签下暂无匹配影片');}
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('is-active');});
+      chip.classList.add('is-active');
+      applyFilter(chip.dataset.filter);
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchBtn=document.getElementById('searchBtn');
+  var searchInput=document.getElementById('siteSearch');
+  function doSearch(){
+    var q=(searchInput.value||'').trim();
+    if(!q){showToast('请输入片名或类型关键词');applyFilter('all');return;}
+    var count=0;
+    cards.forEach(function(card){
+      var text=card.textContent||'';
+      var match=text.indexOf(q)>-1;
+      card.style.display=match?'':'none';
+      if(match)count++;
+    });
+    chips.forEach(function(c){c.classList.remove('is-active');});
+    countNum.textContent=count;
+    filterNote.innerHTML='搜索“<strong>'+q+'</strong>”共找到 <strong>'+count+'</strong> 部影片。';
+    showToast(count>0?'已筛选出 '+count+' 部相关影片':'未找到相关影片，试试其他关键词');
+    document.getElementById('films').scrollIntoView({behavior:'smooth',block:'start'});
+  }
+  searchBtn.addEventListener('click',doSearch);
+  searchInput.addEventListener('keydown',function(e){if(e.key==='Enter'){doSearch();}});
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.film-card').forEach(function(card){
+    var likeBtn=card.querySelector('[data-like]');
+    var favBtn=card.querySelector('[data-fav]');
+    if(likeBtn){
+      likeBtn.addEventListener('click',function(){
+        var base=parseInt(likeBtn.dataset.like,10);
+        var on=likeBtn.classList.toggle('is-on');
+        likeBtn.setAttribute('aria-pressed',on?'true':'false');
+        likeBtn.querySelector('.n').textContent=on?base+1:base;
+        showToast(on?'已点赞，感谢你的观影推荐':'已取消点赞');
+      });
+    }
+    if(favBtn){
+      favBtn.addEventListener('click',function(){
+        var on=favBtn.classList.toggle('is-on');
+        favBtn.setAttribute('aria-pressed',on?'true':'false');
+        favBtn.textContent=on?'★ 已收藏':'☆ 收藏';
+        showToast(on?'已加入收藏片单':'已取消收藏');
+      });
+    }
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var url=location.href.split('#')[0]+'#films';
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast('片单链接已复制');},function(){showToast('复制失败，请手动复制地址栏链接');});
+      }else{
+        showToast('当前环境不支持一键复制，请手动复制地址栏链接');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('is-open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var url=location.href.split('#')[0]+'#films';
+    if(navigator.share){
+      navigator.share({title:'星辰院线电影免费片单',text:'星辰院线电影免费观影指南',url:url}).catch(function(){showToast('已生成分享链接，可手动复制');});
+    }else{
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast('分享链接已复制，快去发给朋友吧');});
+      }else{showToast('分享链接：'+url);}
+    }
+  });
+
+  /* 投稿弹窗 */
+  var modalMask=document.getElementById('modalMask');
+  var modalClose=document.getElementById('modalClose');
+  var modalCancel=document.getElementById('modalCancel');
+  var submitForm=document.getElementById('submitForm');
+  document.getElementById('topFromCta').addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+  document.querySelectorAll('footer a[href="#cta"]').forEach(function(link,i){
+    if(i===0){
+      link.addEventListener('click',function(e){
+        e.preventDefault();
+        modalMask.classList.add('show');
+      });
+    }else{
+      link.addEventListener('click',function(){showToast('编辑部将在收到反馈后尽快跟进');});
+    }
+  });
+  function closeModal(){modalMask.classList.remove('show');}
+  modalClose.addEventListener('click',closeModal);
+  modalCancel.addEventListener('click',closeModal);
+  modalMask.addEventListener('click',function(e){if(e.target===modalMask)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+  submitForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    closeModal();
+    submitForm.reset();
+    showToast('投稿已提交，编辑已收到你的片单线索');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
